@@ -1,4 +1,4 @@
-module github.com/En1ere/cashfix-backend
+module github.com/En1ere/cashfit-go
 
 go 1.25.1
 
